@@ -2,13 +2,13 @@
 
 ## Build & Run
 
-Requires the **.NET 10 SDK**. The solution (`PersonalWebApp.slnx`, the newer XML format) contains a single project; there is no separate test project, so there is no test suite to run.
+Requires the **.NET 11 SDK**. The solution (`PersonalWebApp.slnx`, the newer XML format) contains a single project; there is no separate test project, so there is no test suite to run.
 
 ```bash
 # Compile-check (fastest way to validate a change)
 dotnet build
 
-# Run locally (dev server at https://localhost:5001)
+# Run locally (http://localhost:5247)
 dotnet run --project src/PersonalWebApp
 
 # Publish for deployment
