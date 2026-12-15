@@ -9,6 +9,28 @@ internal static class Events2026
     [
         new()
         {
+            Title = "Microsoft Frontier Tour - Seattle 2026",
+            Link = "https://frontiertour.microsoft.com/flow/microsoft/seattle27/sessioncatalog/page/sessioncatalog/session/1788884479579001f2sR",
+            Items =
+            [
+                new EventModelItem("Build smarter AI agents with your operational data", new Dictionary<string, string>())
+            ],
+            Location = CommonStrings.Seattle,
+            Date = new DateTime(2026, 12, 9)
+        },
+        new()
+        {
+            Title = "Microsoft Ignite 2026",
+            Link = "https://ignite.microsoft.com/en-US/sessions/LAB668",
+            Items =
+            [
+                new EventModelItem("Host apps from anywhere with the new Copilot Managed Runtime", new Dictionary<string, string>())
+            ],
+            Location = CommonStrings.SanFrancisco,
+            Date = new DateTime(2026, 11, 17)
+        },
+        new()
+        {
             Title = "Svitla Smart Talk",
             Link = "https://kommunity.com/svitla-systems/events/svitla-smart-talk-agentic-engineering-for-net-developers-lessons-learned-ecd328a1",
             Items =
