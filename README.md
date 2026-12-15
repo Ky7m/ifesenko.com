@@ -1,6 +1,6 @@
 # ifesenko.com
 
-Personal website built with **Blazor WebAssembly** (.NET 10) and hosted on **Azure Static Web Apps**.
+Personal website built with **Blazor WebAssembly** (.NET 11) and hosted on **Azure Static Web Apps**.
 
 ## Architecture
 
@@ -36,13 +36,13 @@ src/PersonalWebApp/          # Blazor WASM app
 
 ## Local development
 
-Requires the .NET 10 SDK.
+Requires the .NET 11 SDK.
 
 ```bash
 dotnet run --project src/PersonalWebApp
 ```
 
-The Blazor dev server starts on `https://localhost:5001` by default.
+The default launch profile serves the site at `http://localhost:5247`. Use `--launch-profile https` for `https://localhost:7247`.
 
 ## UI primitives (design system extraction)
 
